@@ -26,6 +26,7 @@ Create database's structure
 Generates the first user of the system, when you login at the system will be required that you creates another one for security reasons and after this the first are disable.
 
 Username: admin@admin.com
+
 Password: firstUser123
 
 Soon i will post some tutorial at my Youtube channel to explain how to use and get datas from the system.
