@@ -24,4 +24,7 @@ Para criar a estrutura de banco de dados
 
 Para gerar o primeiro usuário do sistema, ao logar no admin será obrigado a criar um novo usuário e o primeiro do sistema é sempre desabilitado.
 
+Username: admin@admin.com
+Password: firstUser123
+
 Em breve estarei postando vídeos de como configurar e cadastrar artigos utilizando o SBBlog.
