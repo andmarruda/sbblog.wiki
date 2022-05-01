@@ -14,12 +14,15 @@ Change UTC to your corresponding timezone, in my case was 'America/Sao_Paulo'
 
 After it all done let's configurate the system's requirements:
 > sudo php artisan storage:link
+
 Make the storage accessible so the uploaded file will be available ate ./public.
 
 > sudo php artisan migrate
+
 Create database's structure
 
 > sudo php artisan db:seed
+
 Generates the first user of the system, when you login at the system will be required that you creates another one for security reasons and after this the first are disable.
 
 Username: admin@admin.com
