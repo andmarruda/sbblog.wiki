@@ -13,12 +13,15 @@ Adicionar a sua timezone correspondente no meu caso 'America/Sao_Paulo'.
 Feito isso utilize os comandos para configurar os requisitos do sistema.
 
 > sudo php artisan storage:link
+
 Para tornar acessível os arquivos enviados através do upload.
 
 > sudo php artisan migrate
+
 Para criar a estrutura de banco de dados
 
 > sudo php artisan db:seed
+
 Para gerar o primeiro usuário do sistema, ao logar no admin será obrigado a criar um novo usuário e o primeiro do sistema é sempre desabilitado.
 
 Em breve estarei postando vídeos de como configurar e cadastrar artigos utilizando o SBBlog.
