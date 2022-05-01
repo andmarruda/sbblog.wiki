@@ -1,5 +1,9 @@
 Após clonar o repositório do SBBlog para a pasta no seu servidor deve configurar o arquivo .env com as configurações idéias do seu servidor e rodar os seguintes comandos no terminal.
 
+Clone esse projeto para a pasta do seu serivor que irá executar o SBBlog.
+
+> git clone https://github.com/andmarruda/sbblog.git
+
 Instalando as dependências do arquivo composer.json
 
 > composer install
