@@ -1,0 +1,24 @@
+Após clonar o repositório do SBBlog para a pasta no seu servidor deve configurar o arquivo .env com as configurações idéias do seu servidor e rodar os seguintes comandos no terminal.
+
+Lembre-se de alterar o arquivo .env adicionando o banco de dados pgsql, mysql, etc...
+o DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME e DB_PASSWORD.
+
+Para maiores informações sobre o arquivo .env recomendo ler a documentação oficial pelo seguinte link.
+[https://laravel.com/docs/9.x/configuration#accessing-configuration-values](https://laravel.com/docs/9.x/configuration#accessing-configuration-values)
+Mas o SBBlog até o presente momento utiliza somente a parte de banco de dados e de APP do laravel, configurações de email, aws, etc... ainda não estão implementadas.
+
+Alterar as configurações de TIMEZONE no arquivo config/app.php
+	'timezone' => 'UTC'
+Adicionar a sua timezone correspondente no meu caso 'America/Sao_Paulo'.
+Feito isso utilize os comandos para configurar os requisitos do sistema.
+
+> sudo php artisan storage:link
+Para tornar acessível os arquivos enviados através do upload.
+
+> sudo php artisan migrate
+Para criar a estrutura de banco de dados
+
+> sudo php artisan db:seed
+Para gerar o primeiro usuário do sistema, ao logar no admin será obrigado a criar um novo usuário e o primeiro do sistema é sempre desabilitado.
+
+Em breve estarei postando vídeos de como configurar e cadastrar artigos utilizando o SBBlog.
