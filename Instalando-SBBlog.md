@@ -1,5 +1,13 @@
 Após clonar o repositório do SBBlog para a pasta no seu servidor deve configurar o arquivo .env com as configurações idéias do seu servidor e rodar os seguintes comandos no terminal.
 
+Instalando as dependências do arquivo composer.json
+
+> composer install
+
+Caso não tenha o composer instalado siga os passos do site oficial do composer.
+
+<a href="https://getcomposer.org/download/" target="_blank">Composer WebSite</a>
+
 Lembre-se de alterar o arquivo .env adicionando o banco de dados pgsql, mysql, etc...
 o DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME e DB_PASSWORD.
 
