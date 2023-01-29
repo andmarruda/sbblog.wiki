@@ -8,6 +8,8 @@ Instalando as dependências do arquivo composer.json
 
 > composer install
 
+> php artisan vendor:publish --provider="Lunaweb\RecaptchaV3\Providers\RecaptchaV3ServiceProvider"
+
 Caso não tenha o composer instalado siga os passos do site oficial do composer.
 
 <a href="https://getcomposer.org/download/" target="_blank">Composer WebSite</a>
