@@ -4,8 +4,8 @@ Estamos em fase de desenvolvimento.
 
 Para adicionar o recaptcha no sistema é necessário adicionar 2 chaves no seu .env.
 
-googleRecaptchaV3=chave
-googleRecaptchaV3JS=chave
+RECAPTCHAV3_SITEKEY=chave
+RECAPTCHAV3_SECRET=chave
 
 Essas chaves são utilizadas no formulário de comentário e na página de autenticação.
 
@@ -19,8 +19,8 @@ We're in developing phase.
 
 To add recaptcha on the system is necessary add 2 key into your .env.
 
-googleRecaptchaV3=key
-googleRecaptchaV3JS=key
+RECAPTCHAV3_SITEKEY=key
+RECAPTCHAV3_SECRET=key
 
 These keys are utilized in the comment form and authentication page.
 
