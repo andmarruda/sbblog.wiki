@@ -10,6 +10,10 @@ RECAPTCHAV3_SECRET=chave
 
 Essas chaves são utilizadas no formulário de comentário e na página de autenticação.
 
+Após isso rode o comando para habilitar o provider.
+
+php artisan vendor:publish --provider="Lunaweb\RecaptchaV3\Providers\RecaptchaV3ServiceProvider"
+
 Isso trás mais segurança ao Blog e evita tentativas maliciosas.
 
 --------------------------------------------------------------------------------------------------------------
@@ -25,5 +29,9 @@ RECAPTCHAV3_SITEKEY=key
 RECAPTCHAV3_SECRET=key
 
 These keys are utilized in the comment form and authentication page.
+
+Runs the command to enable provider.
+
+php artisan vendor:publish --provider="Lunaweb\RecaptchaV3\Providers\RecaptchaV3ServiceProvider"
 
 This brings more security to the Blog avoiding malicious tries.
