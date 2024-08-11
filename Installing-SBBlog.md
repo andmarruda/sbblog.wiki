@@ -18,7 +18,7 @@ Remember to edit .env file adding the database like pgsql, mysql, and so on...
 the DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME and DB_PASSWORD.
 
 For more informations about .env file i recommend you to read the official documentation of laravel at:
-[https://laravel.com/docs/9.x/configuration#accessing-configuration-values](https://laravel.com/docs/9.x/configuration#accessing-configuration-values)
+[https://laravel.com/docs/11.x/configuration#accessing-configuration-values](https://laravel.com/docs/11.x/configuration#accessing-configuration-values)
 
 SBBlog until now utilizes the database part and APP of laravel env file, the other configurations are not yet implemented.
 
@@ -36,6 +36,14 @@ Make the storage accessible so the uploaded file will be available ate ./public.
 Create database's structure
 
 > sudo php artisan db:seed
+
+Allowing API to VueJS you need to enable it on Laravel 11.
+
+> php artisan install:api
+
+Sbblog 2.0 now uses VueJS in his admin panel, need to install npm dependencies.
+
+> npm install
 
 Generates the first user of the system, when you login at the system will be required that you creates another one for security reasons and after this the first are disable.
 
