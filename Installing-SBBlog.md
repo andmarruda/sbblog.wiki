@@ -45,6 +45,10 @@ Sbblog 2.0 now uses VueJS in his admin panel, need to install npm dependencies.
 
 > npm install
 
+We decide to utilize JWT for auth method in Sbblog, it's needed for VueJS
+
+> php artisan jwt:secret
+
 Generates the first user of the system, when you login at the system will be required that you creates another one for security reasons and after this the first are disable.
 
 Username: admin@admin.com
