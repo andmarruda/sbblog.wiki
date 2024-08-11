@@ -44,6 +44,11 @@ O Sbblog 2.0 conta com o poder do VueJS para instalar o painel administrativo é
 
 > npm install
 
+Para poder utilizar o VueJS também contamos com JWT assim tornando o sistema mais seguro e confiável.
+Precisa gerar o segredo do JWT.
+
+> php artisan jwt:secret
+
 Para gerar o primeiro usuário do sistema, ao logar no admin será obrigado a criar um novo usuário e o primeiro do sistema é sempre desabilitado.
 
 Username: admin@admin.com
