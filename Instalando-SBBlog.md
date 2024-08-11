@@ -18,7 +18,7 @@ Lembre-se de alterar o arquivo .env adicionando o banco de dados pgsql, mysql, e
 o DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME e DB_PASSWORD.
 
 Para maiores informações sobre o arquivo .env recomendo ler a documentação oficial pelo seguinte link.
-[https://laravel.com/docs/9.x/configuration#accessing-configuration-values](https://laravel.com/docs/9.x/configuration#accessing-configuration-values)
+[https://laravel.com/docs/11.x/configuration#accessing-configuration-values](https://laravel.com/docs/11.x/configuration#accessing-configuration-values)
 Mas o SBBlog até o presente momento utiliza somente a parte de banco de dados e de APP do laravel, configurações de email, aws, etc... ainda não estão implementadas.
 
 Alterar as configurações de TIMEZONE no arquivo config/app.php
@@ -35,6 +35,14 @@ Para tornar acessível os arquivos enviados através do upload.
 Para criar a estrutura de banco de dados
 
 > sudo php artisan db:seed
+
+Para permitir o funcionamento da API e do VueJS é necessário habilitar a API no Laravel 11.
+
+> php artisan install:api
+
+O Sbblog 2.0 conta com o poder do VueJS para instalar o painel administrativo é necessário instalar as dependências do npm.
+
+> npm install
 
 Para gerar o primeiro usuário do sistema, ao logar no admin será obrigado a criar um novo usuário e o primeiro do sistema é sempre desabilitado.
 
